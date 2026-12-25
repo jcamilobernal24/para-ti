@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Para Alma Denisse</title>
+<meta name="claude:search" content="Carta navideña interactiva con un sobre que se abre, un árbol con esferas que revelan mensajes y un enlace a una canción. Noche verde con nieve y luces doradas.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#0d2b25;--pino:#1d6b4a;--rojo:#b3243b;--oro:#f2c56b;--nieve:#fffaf2;--tinta:#33221f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--noche);color:var(--nieve);font:18px/1.75 Lora,Georgia,serif;min-height:100vh;overflow-x:hidden}
+main{max-width:520px;margin:auto;padding:24px 18px 60px;position:relative;z-index:1}
+section{display:none;text-align:center}
+section.on{display:block;animation:entra .8s ease}
+@keyframes entra{from{opacity:0;transform:scale(.96)}}
+h1,h2,.firma{font-family:'Dancing Script',cursive;color:var(--oro);line-height:1.2;margin:.4em 0}
+h1{font-size:3rem}h2{font-size:2.3rem}.firma{font-size:1.7rem}
+button,.btn{font:inherit;background:var(--rojo);color:var(--nieve);border:2px solid var(--oro);border-radius:40px;padding:10px 28px;margin:16px 6px;cursor:pointer;display:inline-block;text-decoration:none}
+:focus-visible{outline:3px solid var(--nieve)}
+.sobre{display:block;width:100%;max-width:340px;aspect-ratio:3/2;margin:30px auto;position:relative;background:var(--rojo);border-radius:8px;padding:0;border:0;box-shadow:0 20px 40px #0008}
+.tapa{position:absolute;inset:0 0 40%;background:#cf3a50;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s}
+.sello{position:absolute;left:50%;top:60%;translate:-50% -50%;width:66px;height:66px;border-radius:50%;background:var(--oro);color:var(--rojo);font-size:34px;line-height:66px;animation:late 1.6s infinite}
+.abierto .tapa{transform:rotateX(180deg)}
+@keyframes late{50%{scale:1.12}}
+.papel{background:var(--nieve);color:var(--tinta);text-align:left;padding:28px 22px;border-radius:6px;border-top:8px solid var(--rojo);border-bottom:8px solid var(--pino)}
+.papel h2{color:var(--rojo)}
+.arbol{position:relative;width:100%;max-width:340px;height:370px;margin:auto}
+.arbol i{position:absolute;inset:40px 0 30px;background:linear-gradient(#2b8a60,var(--pino));clip-path:polygon(50% 0,70% 30%,61% 30%,83% 62%,72% 62%,100% 100%,0 100%,28% 62%,17% 62%,39% 30%,30% 30%)}
+.arbol span{position:absolute;top:8px;left:0;right:0;font-size:40px;color:var(--oro);text-shadow:0 0 20px var(--oro)}
+.arbol button{position:absolute;width:48px;height:48px;border-radius:50%;margin:0;padding:0;translate:-50% 0;box-shadow:0 0 16px var(--oro);animation:late 2s infinite}
+.arbol button.vista{background:var(--oro);color:var(--tinta);animation:none}
+#razon{background:var(--nieve);color:var(--tinta);border-radius:16px;padding:18px;font-style:italic;min-height:120px}
+.distancia{display:flex;align-items:center;justify-content:space-between;font-size:64px;margin:30px 0;height:90px}
+.distancia b{color:var(--oro);animation:junta 4s ease-in-out infinite alternate}
+.distancia b:last-child{animation-name:junta2}
+@keyframes junta{to{transform:translateX(120px)}}
+@keyframes junta2{to{transform:translateX(-120px)}}
+.copo{position:fixed;top:-20px;pointer-events:none;animation:cae linear infinite}
+@keyframes cae{to{transform:translate(30px,110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="on" id="s0">
+<p>Una carta de Navidad para</p>
+<h1>Alma Denisse</h1>
+<button class="sobre" id="sobre" aria-label="Abrir la carta"><span class="tapa"></span><span class="sello">♥</span></button>
+<p class="firma">con amor, Juan Camilo</p>
+<p>Toca el sobre para abrirlo</p>
+</section>
+
+<section id="s1">
+<div class="papel">
+<h2>Alma Denisse,</h2>
+<p>Hola, por aquí escribiéndote una carta, pero con mucho amor.</p>
+<p>Hoy vivimos otra Navidad juntos. Gracias a Dios, desde que nos conocimos tuve la fortuna de pasar cada Navidad a tu lado, no solo mientras hemos sido novios, sino también como amiga, en donde te sentía igual de cercana.</p>
+<p>Tal vez te he dicho muchas cosas en estos años y puede que suene repetido todo lo que te digo, pero lastimosamente aún sigo sin encontrar una palabra que describa, que le haga justicia a la maravillosa persona que eres.</p>
+<p>Dirás que siempre te digo lo mismo y tienes razón, pero no me canso de decirte lo mucho que me encantas. A diario no te lo digo, y es un error mío no recordártelo a diario; solo te digo «te amo», lo cual no es suficiente para lo que siento por ti.</p>
+<p>Te quería agradecer hoy, en esta Navidad, por siempre estar para mí, y pedirte perdón por no darte todo lo que te mereces.</p>
+<p>Anoche me hiciste darme cuenta de que es verdad lo que me dices: siempre me pides algo y yo no te lo doy como te lo mereces. La verdad, te entiendo y lo siento. No sé si de algo vale decírtelo en estos momentos, pero quería mencionártelo.</p>
+<p>Como te digo, tienes razón en todo lo que me dices, y quisiera hacerlo, y que no sientas dudas sobre si debíamos darnos otra oportunidad. Quisiera que sigamos luchando como siempre lo hemos hecho, porque el amor todo lo puede, y más ejemplos que nosotros, imposible.</p>
+<p>Feliz Navidad, amor, y pido por muchas Navidades más junto a ti. Disculpa si el mensaje no fue muy navideño, pero creo que todo se resume en que te amo.</p>
+</div>
+<button data-ir="2">Ver lo que más amo de ti</button>
+</section>
+
+<section id="s2">
+<h2>Lo que más amo de ti</h2>
+<p>Toca las esferas en orden</p>
+<div class="arbol" id="arbol"><span>★</span><i></i></div>
+<p id="razon" aria-live="polite">Cada esfera guarda algo que quiero decirte.</p>
+<button data-ir="1">Volver a la carta</button><button data-ir="3">Nuestra canción</button>
+</section>
+
+<section id="s3">
+<h2>Nuestra canción</h2>
+<div class="distancia" aria-hidden="true"><b>★</b><b>★</b></div>
+<p>Esta canción representa que, a pesar de la distancia, estamos juntos, y que no podría estar sin ti.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://open.spotify.com/track/03oCjV73Utu9KpXrgcqoTJ">▶ Escuchar en Spotify</a>
+<p class="firma">Feliz Navidad, amor. Te amo.</p>
+<button data-ir="2">Volver</button><button data-ir="0">Ver desde el inicio</button>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+function ir(n){document.querySelectorAll('section').forEach((s,i)=>s.classList.toggle('on',i==n));$('#sobre').classList.remove('abierto');scrollTo(0,0)}
+$('#sobre').onclick=e=>{e.currentTarget.classList.add('abierto');setTimeout(()=>ir(1),1100)};
+document.querySelectorAll('[data-ir]').forEach(b=>b.onclick=()=>ir(+b.dataset.ir));
+const razones=[
+'La verdad, no sabría qué decir en este apartado, y no es porque me falten cosas que me gusten de ti, sino más bien porque se puede resumir en una simple palabra… todo. Absolutamente todo de ti me encanta.',
+'Aunque no me creas muchas veces, tranquila, yo tampoco sé cómo es que tengo una niña que tenga absolutamente todo lo que me gusta. Era impensable hasta el momento en que te conocí.',
+'Creo que te lo he dicho muchas veces, pero quería recalcar que me encantas: esos ojitos tuyos que resaltan en cualquier lugar, que iluminan a cualquiera que miras.',
+'Tu boquita bonita, que no he probado, pero que me muero por hacerlo.',
+'Tu carita, tus cejas, tus pestañas… todo, absolutamente todo de ti me encanta, y no solo en lo físico, sino también en lo emocional.',
+'Encontré a la mejor niña que pueda existir.'];
+[[50,75],[40,140],[62,150],[34,225],[66,230],[50,285]].forEach(([x,y],i)=>{
+const b=document.createElement('button');b.textContent=i+1;b.style.cssText=`left:${x}%;top:${y}px`;
+b.onclick=()=>{b.classList.add('vista');$('#razon').textContent=razones[i]};$('#arbol').append(b)});
+for(let i=0;i<30;i++){const c=document.createElement('div');c.className='copo';c.textContent='❄';
+c.style.cssText=`left:${Math.random()*100}%;font-size:${8+Math.random()*14}px;opacity:${.3+Math.random()*.5};animation-duration:${7+Math.random()*9}s;animation-delay:-${Math.random()*15}s`;document.body.append(c)}
+</script>
+</body>
+</html>
